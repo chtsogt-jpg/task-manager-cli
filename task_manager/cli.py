@@ -26,7 +26,7 @@ def list_tasks():
         return
 
     click.echo(f"\n  {'ID':<6}{'Title':<30}{'Status':<12}")
-    click.echo(f"  {'─'*6}{'─'*30}{'─'*12}")
+    click.echo(f"  {'-'*6}{'-'*30}{'-'*12}")
 
     for t in tasks:
         status = "[x] done" if t["completed"] else "[ ] pending"
